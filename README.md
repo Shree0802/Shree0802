@@ -12,7 +12,7 @@
 
 <!-- 👋 INTRODUCTION -->
 <h1 align="center">
-  Hey there, I'm <a href="https://github.com/[YOUR_USERNAME]">[YOUR_NAME]</a> 👋
+  Hey there, I'm <a href="https://github.com/[YOUR_USERNAME]">PRATHAMESH PATIL</a> 👋
 </h1>
 
 <h3 align="center">
@@ -51,9 +51,9 @@
 
 ### Hey! Nice to see you here! 💗
 
-I'm **[YOUR_NAME]**, a passionate developer who loves exploring technology, building creative projects, and solving real-world problems through code.
+I'm **Prathamesh Patil**, a passionate developer who loves exploring technology, building creative projects, and solving real-world problems through code.
 
-- 🎓 Currently pursuing **[YOUR_DEGREE]** at [YOUR_COLLEGE].
+- 🎓 Currently pursuing **B.Tech in Artificial Intelligence and Machine Learning at D.Y. Patil College of Engineering and Technology, Kolhapur.**
 - 💻 Interested in **Full Stack Development**.
 - 🤖 Exploring **Artificial Intelligence & Machine Learning**.
 - 📊 Passionate about **Data Analytics and Visualization**.
@@ -71,7 +71,7 @@ I'm **[YOUR_NAME]**, a passionate developer who loves exploring technology, buil
 
 <br/><br/>
 
-**[YOUR_NAME]**
+**Prathamesh Patil**
 
 <sub>Code • Learn • Build • Repeat</sub>
 
